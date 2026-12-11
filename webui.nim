@@ -645,7 +645,7 @@ proc script*(window: Window; script: string; timeout: int = 0, bufferLen: static
   ## Run Javascript code `script` and return the result
   ## 
   ## Returns a tuple containing the response (`data`) and whether or not
-  ## there was an error (`error`, `true` if an error occured, `false` otherwise).
+  ## there was an error (`error`, `true` if an error occurred, `false` otherwise).
   ## If an error occured, the error message will be held in `data`.
   ## 
   ## :window: The window to run the Javascript code in.
